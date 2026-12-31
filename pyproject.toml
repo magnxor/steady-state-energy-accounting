@@ -1,0 +1,13 @@
+[project]
+name = "steady-state-energy-accounting"
+version = "0.1.0"
+description = "Comparison of steady-state extrapolated and whole-run GPU energy in multilingual LLM inference."
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24", "pandas>=2.0", "scipy>=1.10", "matplotlib>=3.7"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
